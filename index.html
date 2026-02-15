@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="google-site-verification" content="abcd1234xyz" />
+
+    <meta name="description" content="Simple Rock Paper Scissors game built using HTML, CSS and JavaScript. Play online for free.">
+<meta name="keywords" content="rock paper scissors game, javascript game, simple web game">
+<meta name="author" content="Raju">
+
+    <title>Rock Paper Scissors Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Rock Paper Scissors Game 🎮</h1>
+
+    <div class="scoreboard">
+        <h2>You: <span id="userScore">0</span></h2>
+        <h2>Computer: <span id="computerScore">0</span></h2>
+    </div>
+
+    <div class="choices">
+        <img src="rock.jpeg" alt="Rock" onclick="playGame('rock')">
+        <img src="paper.jpeg" alt="Paper" onclick="playGame('paper')">
+        <img src="scissors.jpeg" alt="Scissors" onclick="playGame('scissors')">
+    </div>
+
+    <h2 id="result"><span id="resultTest">Choose one to start the game!</span></h2>
+
+    <button onclick="resetGame()">Restart Game 🔄</button>
+
+    <!-- Sound Effects -->
+    <audio id="winSound" src="https://www.soundjay.com/buttons/sounds/button-4.mp3"></audio>
+    <audio id="loseSound" src="https://www.soundjay.com/buttons/sounds/button-10.mp3"></audio>
+
+     <div class="credit">
+        Structure, Style & Logic Made by Raju <br/>
+        Follow us on 
+        <a href="https://instagram.com/raju_shakya_3644" target="_blank">
+            Instagram
+        </a>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
